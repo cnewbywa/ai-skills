@@ -1,0 +1,11 @@
+{
+  "typescript": {
+    "command": "${CLAUDE_PLUGIN_ROOT}/scripts/tsc-lsp.sh",
+    "extensionToLanguage": {
+      ".ts": "typescript",
+      ".tsx": "typescriptreact",
+      ".mts": "typescript",
+      ".cts": "typescript"
+    }
+  }
+}
