@@ -12,10 +12,14 @@ See the [project overview](https://github.com/cnewbywa/.github) and the [plans](
 | --- | --- | --- |
 | `core` | base | coding, security, testing, Git, API, event and MCP design |
 | `java` | language | Java 25, JUnit 6, native images, Maven |
-| `typescript` | language | TypeScript, Node, web testing, Vite |
+| `typescript` | language | TypeScript, Node, web testing, Vite; TypeScript 7 language server |
 | `review` | | reviewer agents and their coordinator |
 
 Framework, technology and application plugins are added when their code arrives.
+
+The `typescript` language server is the project's own `tsc --lsp`, so run `pnpm install` first.
+It serves hover and navigation; type errors were not delivered to Claude automatically when tested,
+so `tsc --noEmit` stays the check.
 
 ## Use
 
