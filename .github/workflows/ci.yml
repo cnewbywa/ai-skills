@@ -1,0 +1,28 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  repo:
+    uses: cnewbywa/.github/.github/workflows/repo-checks.yml@main
+  skills:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check_skills.py
+      - run: shellcheck scripts/*.sh
+      - run: for manifest in .claude-plugin/marketplace.json plugins/*/.claude-plugin/plugin.json; do jq -e .name "$manifest" >/dev/null; done
+  codeql:
+    permissions:
+      contents: read
+      security-events: write
+    uses: cnewbywa/.github/.github/workflows/codeql.yml@main
+    with:
+      languages: '["python","actions"]'
+  dependency-review:
+    uses: cnewbywa/.github/.github/workflows/dependency-review.yml@main

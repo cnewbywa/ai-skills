@@ -1,0 +1,29 @@
+{
+  "name": "platform-skills",
+  "owner": {
+    "name": "cnewbywa"
+  },
+  "description": "Skills and review agents for a technology test project.",
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Framework-neutral engineering rules: coding, security, testing, Git, APIs, events and MCP."
+    },
+    {
+      "name": "java",
+      "source": "./plugins/java",
+      "description": "Java 25, JUnit 6, GraalVM native images and Maven."
+    },
+    {
+      "name": "typescript",
+      "source": "./plugins/typescript",
+      "description": "TypeScript, Node, web testing and Vite."
+    },
+    {
+      "name": "review",
+      "source": "./plugins/review",
+      "description": "Specialist reviewer agents and the coordinator behind task review."
+    }
+  ]
+}

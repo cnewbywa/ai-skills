@@ -1,0 +1,9 @@
+{
+  "name": "java",
+  "version": "0.1.0",
+  "description": "Java 25, JUnit 6, GraalVM native images and Maven.",
+  "author": {
+    "name": "cnewbywa"
+  },
+  "license": "Apache-2.0"
+}

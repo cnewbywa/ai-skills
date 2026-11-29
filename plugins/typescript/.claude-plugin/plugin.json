@@ -1,0 +1,9 @@
+{
+  "name": "typescript",
+  "version": "0.1.0",
+  "description": "TypeScript, Node, web testing and Vite.",
+  "author": {
+    "name": "cnewbywa"
+  },
+  "license": "Apache-2.0"
+}

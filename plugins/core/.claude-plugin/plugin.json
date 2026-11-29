@@ -1,0 +1,9 @@
+{
+  "name": "core",
+  "version": "0.1.0",
+  "description": "Framework-neutral engineering rules: coding, security, testing, Git, APIs, events and MCP.",
+  "author": {
+    "name": "cnewbywa"
+  },
+  "license": "Apache-2.0"
+}
