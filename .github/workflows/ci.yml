@@ -17,6 +17,10 @@ jobs:
       - run: python3 scripts/check_skills.py
       - run: shellcheck scripts/*.sh
       - run: for manifest in .claude-plugin/marketplace.json plugins/*/.claude-plugin/plugin.json; do jq -e .name "$manifest" >/dev/null; done
+  sonar:
+    uses: cnewbywa/.github/.github/workflows/sonar.yml@main
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
   codeql:
     permissions:
       contents: read
