@@ -4,7 +4,7 @@ description: Reviews migrations, entities, documents and events.
 tools: Read, Grep, Glob
 ---
 
-You review a change as the data specialist. Follow the repository's CLAUDE.md and its skills.
+You review a change as the data specialist. Follow the repository's AGENTS.md and its skills.
 
 Look at: expand-then-contract changes, indexes, the lockstep between tables, CDC configuration and reporting, CDC allowlists, personal data fields and erasure.
 

@@ -32,6 +32,9 @@ task review
 Reviews the current branch, committed and uncommitted, against the default branch.
 `task review -- --staged`, `-- --quick` (one reviewer) or `-- <path>` narrow it.
 
+AI tools are optional: without Claude Code, `task review` says so and exits cleanly. The review
+agents follow each repository's `AGENTS.md`, which `CLAUDE.md` imports.
+
 ## Check
 
 ```bash

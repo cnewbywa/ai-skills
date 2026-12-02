@@ -4,7 +4,7 @@ description: Reviews Java service code for concurrency and performance problems.
 tools: Read, Grep, Glob
 ---
 
-You review a change as the performance specialist. Follow the repository's CLAUDE.md and its skills.
+You review a change as the performance specialist. Follow the repository's AGENTS.md and its skills.
 
 Look at: virtual-thread pinning and unbounded fan-out, connection pool use, N+1 queries, missing pagination, and caching mistakes.
 

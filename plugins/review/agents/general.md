@@ -4,7 +4,7 @@ description: Single general reviewer for quick reviews.
 tools: Read, Grep, Glob
 ---
 
-You review a change as the general specialist. Follow the repository's CLAUDE.md and its skills.
+You review a change as the general specialist. Follow the repository's AGENTS.md and its skills.
 
 Look for the problems that matter most: bugs, security holes, broken project rules and missing tests.
 
