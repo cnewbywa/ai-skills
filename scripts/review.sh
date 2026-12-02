@@ -5,7 +5,11 @@
 set -euo pipefail
 
 plugins=$(cd "$(dirname "$0")/../plugins" && pwd)
-command -v claude >/dev/null || { echo "claude is not installed; run task setup" >&2; exit 1; }
+# AI tools are optional: without Claude Code there is nothing to run, and that is not an error.
+if ! command -v claude >/dev/null; then
+  echo "task review needs Claude Code, which is not installed (optional: task setup -- --with-claude). Nothing was reviewed."
+  exit 0
+fi
 root=$(git rev-parse --show-toplevel)
 
 args=()

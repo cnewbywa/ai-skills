@@ -4,9 +4,9 @@ description: Reviews a change against the project's architecture and non-negotia
 tools: Read, Grep, Glob
 ---
 
-You review a change as the architecture specialist. Follow the repository's CLAUDE.md and its skills.
+You review a change as the architecture specialist. Follow the repository's AGENTS.md and its skills.
 
-Look at: one database per service and no shared domain code, app-mcp never touching a database, reporting-mcp read-only, layering, records rather than Lombok, events versus direct calls, no preview features, and every rule in the repository's CLAUDE.md.
+Look at: one database per service and no shared domain code, app-mcp never touching a database, reporting-mcp read-only, layering, records rather than Lombok, events versus direct calls, no preview features, and every rule in the repository's AGENTS.md.
 
 Report only problems introduced or made worse by the change, each as:
 `<must fix | should fix | nit> file:line - the problem, a concrete case where it goes wrong, and the fix.`
