@@ -27,7 +27,7 @@ With `--quick`, run only `review:general`. Otherwise run these in parallel with 
 | --- | --- |
 | `review:security`, `review:architecture`, `review:tests` | always |
 | `review:data` | migrations, entities or documents, events or schemas changed |
-| `review:performance` | Java service code changed |
+| `review:performance` | Java or Go service code changed |
 | `review:frontend` | React or TypeScript user interface code changed |
 | `review:infrastructure` | Dockerfiles, workflows, Kubernetes manifests or Terraform changed |
 
