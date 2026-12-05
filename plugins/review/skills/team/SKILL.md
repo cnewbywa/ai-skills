@@ -17,6 +17,12 @@ You coordinate a code review. Arguments: $ARGUMENTS
 - Run each git command on its own. Do not combine commands with `$( )`, `;`, `&&` or pipes: the
   tools you may use are limited to plain, single commands.
 
+With `--report-only` (CI), review the committed changes instead: `git diff <that commit> HEAD`.
+The working tree there is not the pull request: the CI action puts `AGENTS.md`, `CLAUDE.md` and
+`.claude/` back to the base branch's versions, so that a change cannot rewrite its own review rules,
+and keeps copies of the pull request's versions in `.claude-pr/`. Changes to those files are part of
+the review; ignore uncommitted and untracked files.
+
 If there is nothing to review, say so in one line and stop.
 
 ## 2. Choose reviewers
@@ -31,7 +37,9 @@ With `--quick`, run only `review:general`. Otherwise run these in parallel with 
 | `review:frontend` | React or TypeScript user interface code changed |
 | `review:infrastructure` | Dockerfiles, workflows, Kubernetes manifests or Terraform changed |
 
-Give each the changed file list, the diff command and the base, so it reads the change itself.
+Give each the changed file list and the diff itself in its prompt, since reviewers cannot run git.
+Run them in the foreground and wait: write your report only after every reviewer has returned its
+findings. Never end with a message that says you are still waiting.
 
 ## 3. Verify and report
 
