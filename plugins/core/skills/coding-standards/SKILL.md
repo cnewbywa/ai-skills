@@ -1,6 +1,6 @@
 ---
 name: coding-standards
-description: General coding rules: naming, structure, errors, comments and scope of a change. Use when writing or changing code in any language.
+description: General coding rules: naming, structure, errors, comments, scope of a change and choosing versions. Use when writing or changing code in any language, or starting a project or adding a dependency.
 ---
 
 # coding-standards
@@ -13,3 +13,16 @@ Builds on: nothing
 - Model expected outcomes as values; use exceptions for the unexpected. Never swallow an error: handle it, add context and rethrow, or let it propagate.
 - Comment why, not what. Delete dead code instead of commenting it out.
 - Change only what the task needs; put unrelated clean-up in its own change.
+
+## Choosing versions
+
+When starting a new project, module or dependency, unless told otherwise:
+
+- Use the newest LTS line where the project has one (for example Java and Node), and the newest
+  stable release where it has none (for example Go and most libraries). No previews, milestones or
+  release candidates.
+- Use the latest patch release of that line.
+- Look the version up in the official release list or package registry. Do not rely on memory,
+  which is out of date.
+- Where the repository or its plans already pin a version or line, follow that, and say if a newer
+  one exists. Upgrading existing code is its own change.
